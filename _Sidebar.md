@@ -1,4 +1,4 @@
 **Wiki**
 
 * [Home](https://github.com/BrolleBrolin/Portfolio/wiki)
-* [Tidigare arbeten](https://github.com/BrolleBrolin/Portfolio/wiki/Random-Page-2)
+* [Tidigare arbeten](https://github.com/BrolleBrolin/Portfolio/wiki/Tidigare-skolarbeten)
