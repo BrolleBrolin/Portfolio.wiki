@@ -1,1 +1,0 @@
-Epic content coming soon..
